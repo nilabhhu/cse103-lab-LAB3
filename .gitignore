@@ -1,3 +1,31 @@
+# Python bytecode & cache
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
+
+# Environment & virtual environments
 .env
+.venv/
+venv/
+ENV/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# IDEs & editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
